@@ -1,0 +1,26 @@
+# Biến môi trường & mật khẩu
+.env
+*.env.local
+
+# Java / Spring Boot / Maven / Gradle
+target/
+.mvn/
+build/
+.gradle/
+*.jar
+*.war
+
+# Node / React / Frontend
+node_modules/
+dist/
+.vite/
+
+# IDE & Hệ điều hành
+.idea/
+*.iml
+.vscode/
+.DS_Store
+Thumbs.db
+
+# File backup CSDL dung lượng lớn (nếu có)
+*.bak
