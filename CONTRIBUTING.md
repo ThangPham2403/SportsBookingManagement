@@ -4,10 +4,10 @@
 | Thành viên | Tài khoản GitHub | Vai trò chính | Phụ trách chuyên môn & SQL |
 | :--- | :--- | :--- | :--- |
 | Phạm Đức Thắng | `@ThangPham2403` | Trưởng nhóm / Phân tích | Use Case, Quy tắc nghiệp vụ, Review PR, Tích hợp |
-| Thành viên B | `@usernameB` | Thiết kế CSDL | ERD, Chuẩn hóa 3NF, DDL (`migrations/`), `seed/` |
-| Thành viên C | `@usernameC` | DBA / Lập trình CSDL | View, SP, Function, Trigger, Index, Security, Backup |
-| Thành viên D | `@usernameD` | Backend Developer | Spring Boot, Entity/JPA, Flyway, REST API, Security |
-| Thành viên E | `@usernameE` | Frontend & Kiểm thử | React + TS, Giao diện, JUnit/Testcontainers, Docker |
+| Thành viên B | `@hienhiennguyen1232010` | Thiết kế CSDL | ERD, Chuẩn hóa 3NF, DDL (`migrations/`), `seed/` |
+| Thành viên C | `@vuhongnhung2403` | DBA / Lập trình CSDL | View, SP, Function, Trigger, Index, Security, Backup |
+| Thành viên D | `@haveyChien` | Backend Developer | Spring Boot, Entity/JPA, Flyway, REST API, Security |
+| Thành viên E | `@Anh2032026` | Frontend & Kiểm thử | React + TS, Giao diện, JUnit/Testcontainers, Docker |
 
 ## 2. Quy tắc Git bắt buộc
 - Không commit trực tiếp vào nhánh `main`.
